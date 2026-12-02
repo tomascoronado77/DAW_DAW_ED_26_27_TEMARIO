@@ -38,7 +38,7 @@ A tener en cuenta:
 Vamos a reutilizar la misma clase de la práctica anterior:
 
 ```java
-package dam2526.pruebas;
+package dam2627.pruebas;
 
 public class EvaluadorNotas {
 
@@ -149,7 +149,7 @@ Por ejemplo:
 Vamos a crear una nueva clase en la carpeta `test`, dentro del mismo paquete:
 
 ```text
-dam2526.pruebas.test
+dam2627.pruebas.test
 ```
 
 ### Nombre recomendado
@@ -176,7 +176,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
-import dam2526.pruebas.EvaluadorNotas;
+import dam2627.pruebas.EvaluadorNotas;
 ```
 
 ### Explicación
@@ -192,7 +192,7 @@ import dam2526.pruebas.EvaluadorNotas;
 ## 10. Código completo de la práctica
 
 ```java
-package dam2526.pruebas.test;
+package dam2627.pruebas.test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -201,7 +201,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
-import dam2526.pruebas.EvaluadorNotas;
+import dam2627.pruebas.EvaluadorNotas;
 
 public class EvaluadorNotasParameterizedTest {
 
@@ -420,7 +420,7 @@ No siempre interesa convertir todo en parametrizado.
 
 ### Paso 1
 
-Dentro de la carpeta `test`, en el paquete `dam2526.pruebas.test`, crea una clase normal llamada:
+Dentro de la carpeta `test`, en el paquete `dam2627.pruebas.test`, crea una clase normal llamada:
 
 ```text
 EvaluadorNotasParameterizedTest
@@ -494,4 +494,3 @@ Por ejemplo:
 
 ---
 
-Si quieres, el siguiente paso lógico es que te prepare la **Práctica 3** sobre el apartado 9 de tu fuente: **pruebas de números decimales con delta**, manteniendo el mismo estilo guiado.
